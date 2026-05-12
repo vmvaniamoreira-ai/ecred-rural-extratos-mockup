@@ -1,0 +1,33 @@
+## Objetivo
+Elabore uma landing page contendo um protótipo de lista, com os campos que estão exibidos na planilha em anexo, representando o status de processamento de rotinas de RPA,omo um protótipo navegável.
+
+# input
+a) Planilha contendo campos para a landing page, indicando formatos adequados e esperados em cada coluna: "G:\Meu Drive\Pessoal\Projetos\Mockups\eCredRural - Extratos\Mockup_SharePoint_Extratos_ICMS.xlsx"
+b) Escopo do projeto de automação - apenas como referência: "G:\Meu Drive\Pessoal\Projetos\Mockups\eCredRural - Extratos\Análise de Requisitos - RPA eCredRural - Extrato de Crédito - V1.1.pdf"
+
+# contexto
+a) elabore uma landing page, contendo uma lista que será depois desenvolvida em Sharepoint
+b) a lista deve conter as colunas existentes na planilha, inclusive com indicação de formatação e ícones a serem utilizados 
+c) popule a lista com 20 linhas, com textos e exemplos similares
+d) a coluna Status  atual deve trazer indicador em cores com as opções "Pendente" (amarelo), "Em processamento" (azul), "Processado com sucesso" e "Processado sem movimentação" (verde), "Erro / Exceção" e 
+"Erro / Falha no envio" (vermelho)
+e) a coluna ação (1a coluna) deve trazer 1 ícone, representando histórico, a ser replicado em todas as linhas, contendo tooltip correspondente
+f) a coluna Link PDF deve trazer indicador visual de uma pasta, a ser aberta, como um hiperlink; Apresentar tooltip "Extratos do Cliente"
+g) deve apresentar no topo da lista ícones que indiquem recursos de filtro, pesquisa e exportação
+h) o ícone exportação, qdo clicado, deve apresentar as opções PDF e CSV
+i) no final da lista, mostrar indicador de paginação (para dar ideia de mais contexto na próxima página)
+f) as colunas devem seguir a sequência apresentada na planilha do mockup inicial 
+g) apresentar total de registros na barra inferior, próximo à paginação
+h) permita navegar no site do mockup em localhost
+
+# estilo
+- Fundo branco
+- Sombras leves
+- Tipografia moderna
+- visual clean
+
+# OUTPUT ESPERADO
+Gerar:
+- Landing page que permita a sensação de navegação real em uma lista de sharepoint
+
+Deve ser seguido rigorosamente a estrutura deste Prompt Mestre, sem buscar dados fora deste contexto e planilha enviada, nem alucinações. 
